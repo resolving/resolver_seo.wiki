@@ -25,3 +25,5 @@ This will import Landing page data (entrances, bounce, new users etc) for the co
 This will scrape google substituting NAME for the company name in each search. It will extract details of the first page enabling us to understand where we are and who is above us. On a Crichton server
 
     bundle exec rake "scrape_google[NAME complaints]"
+
+(NOTE: The "" around the rake command so we can have white space in the arguments)
