@@ -20,3 +20,5 @@ This will import Landing page data (entrances, bounce, new users etc) for the co
      
     #for every month in a year
     bundle exec rake ga_company_pages_year[2016]
+
+#### Scrape data from Google (very slowly)
