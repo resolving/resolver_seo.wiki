@@ -13,7 +13,7 @@ This will import Company, Service and ServiceType models PLUS month on month cou
     bundle exec rake resolver:seo:export_resolver_models
 
 #### Import Landing Page Data from GA for a month or a 'year of months' with the rake task:
-On a crichton server:
+This will import Landing page data (entrances, bounce, new users etc) for the company and the company-contact-details page. Data is matched to the Company model using the slug. On a crichton server:
 
     #for a year and month
     bundle exec rake ga_company_pages[2016,4]
