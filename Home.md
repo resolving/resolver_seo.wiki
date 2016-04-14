@@ -22,3 +22,6 @@ This will import Landing page data (entrances, bounce, new users etc) for the co
     bundle exec rake ga_company_pages_year[2016]
 
 #### Scrape data from Google (very slowly)
+This will scrape google substituting NAME for the company name in each search. It will extract details of the first page enabling us to understand where we are and who is above us. On a Crichton server
+
+    bundle exec rake "scrape_google[NAME complaints]"
