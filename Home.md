@@ -15,6 +15,8 @@ On a complaint server:
 #### Import Landing Page Data from GA for a month or a 'year of months' with the rake task:
 On a crichton server:
 
+    #for a year and month
     bundle exec rake ga_company_pages[2016,4]
+     
+    #for every month in a year
     bundle exec rake ga_company_pages_year[2016]
-
