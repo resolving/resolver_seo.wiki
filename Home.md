@@ -8,5 +8,10 @@ Resolver SEO is a gem that combines data from:
 The data is stored in Mongo using Mongoid. Data that varies over time - Case File Counts, Landing Page Counts are stored in monthly records. Scrapes of Google have a created_at timestamp so are a snapshot of the time they are created.
 
 ### Import Models from the webapp with the rake task:
+On a complaint server:
 
-    bundle exec rake resolver:seo:export_resolver_models
+    bundle exec rake resolver:sen:export_resolver_models
+
+### Import Landing Page Data from GA with the rake task:
+
+    bundle exec rake 
